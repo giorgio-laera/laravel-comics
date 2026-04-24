@@ -1,0 +1,32 @@
+// Fonts
+@import url('https://fonts.bunny.net/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import 'bootstrap/scss/bootstrap';
+
+ a{
+    text-decoration: none;
+ }
+ .container-jumbo{
+height: 22rem;
+ overflow: hidden;
+ }
+ #jumbo{
+   width: 100%;
+ }
+ .w-card{
+   width: calc((100%/6) - 1rem);
+   border: none;
+ }
+.card-img{
+   width: 7rem;
+   height: 7rem;
+   overflow: hidden;
+   margin-bottom: 1rem;
+}
+.dc-container{
+   height: 10rem;
+}
